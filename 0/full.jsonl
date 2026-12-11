@@ -1,0 +1,723 @@
+{
+  "info": {
+    "id": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+    "slug": "witty-planet",
+    "projectID": "a67fe48ec3e8acb397e53ff93f2e5334157f83bf",
+    "directory": "/home/eccf/examples/reusable-data-table-component-vue",
+    "path": "",
+    "title": "Test des fonctionnalités d'Entire CLI",
+    "agent": "build",
+    "model": {
+      "id": "claude-sonnet-5-5",
+      "providerID": "C2-anthropic",
+      "variant": "Max Thinking"
+    },
+    "version": "1.18.19",
+    "summary": {
+      "additions": 0,
+      "deletions": 0,
+      "files": 0
+    },
+    "cost": 0.1135488,
+    "tokens": {
+      "input": 14,
+      "output": 1840,
+      "reasoning": 0,
+      "cache": {
+        "read": 48433,
+        "write": 36111
+      }
+    },
+    "time": {
+      "created": 1797002204643,
+      "updated": 1797002400716
+    }
+  },
+  "messages": [
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1797002204686
+        },
+        "agent": "plan",
+        "model": {
+          "providerID": "C2-anthropic",
+          "modelID": "claude-sonnet-5-5",
+          "variant": "Max Thinking"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_265ad960e001wWqg2s7o6EFDzk",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "j'ai installé entire cli sur ce projet et j'aimerais tester les fonctionnalités de entire. ",
+          "id": "prt_265ad9611001ck93yyJ37Xy0b5",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ad960e001wWqg2s7o6EFDzk"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265ad960e001wWqg2s7o6EFDzk",
+        "role": "assistant",
+        "mode": "plan",
+        "agent": "plan",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0.040573,
+        "tokens": {
+          "total": 15708,
+          "input": 4,
+          "output": 174,
+          "reasoning": 0,
+          "cache": {
+            "write": 15530,
+            "read": 0
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002205022,
+          "completed": 1797002209936
+        },
+        "finish": "tool-calls",
+        "id": "msg_265ad975e002s0qSIk0jV11JTd",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265ada195001StdWqdkhIo9S6Y",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ad975e002s0qSIk0jV11JTd"
+        },
+        {
+          "type": "text",
+          "text": "Je suis en mode lecture seule, donc je vais d'abord inspecter le projet pour comprendre comment Entire CLI y est installé.",
+          "time": {
+            "start": 1797002207698,
+            "end": 1797002208003
+          },
+          "id": "prt_265ada1d2001CfzZxse45ruADq",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ad975e002s0qSIk0jV11JTd"
+        },
+        {
+          "type": "tool",
+          "tool": "bash",
+          "callID": "toolu_01XCzfpy5RE2W5vS6QdzgTH1",
+          "state": {
+            "status": "completed",
+            "input": {
+              "command": "cd /home/eccf/examples/reusable-data-table-component-vue && git status --short | head; ls -a; which entire; entire --version 2>&1 | head -3; ls .entire 2>&1 | head; git log --oneline | head -5"
+            },
+            "output": ".\n..\n.babelrc\n.editorconfig\n.entire\n.firebase\n.firebaserc\n.gcloudignore\n.git\n.gitignore\n.opencode\n.prettierrc\nREADME.md\napp.yaml\nassets\ncomponents\ndatabase.rules.json\ndescription.json\nfirebase.json\nhello-entire.md\nhelpers\njest.config.js\nlayouts\nmiddleware\nmixins\nnuxt.config.js\npackage-lock.json\npackage.json\npages\nplugins\nquiz.js\nstatic\nstore\ntest\n/home/eccf/.local/bin/entire\nEntire CLI 0.13.7\nGo version: go1.27.5\nOS/Arch: linux/amd64\nlogs\nsettings.json\ntmp\nc2c0250 Enable Entire\n0762316 add first entire checkpoint\n98cc3a9 Update README.md\n863f082 update\nb5d0ee4 update\n",
+            "metadata": {
+              "output": ".\n..\n.babelrc\n.editorconfig\n.entire\n.firebase\n.firebaserc\n.gcloudignore\n.git\n.gitignore\n.opencode\n.prettierrc\nREADME.md\napp.yaml\nassets\ncomponents\ndatabase.rules.json\ndescription.json\nfirebase.json\nhello-entire.md\nhelpers\njest.config.js\nlayouts\nmiddleware\nmixins\nnuxt.config.js\npackage-lock.json\npackage.json\npages\nplugins\nquiz.js\nstatic\nstore\ntest\n/home/eccf/.local/bin/entire\nEntire CLI 0.13.7\nGo version: go1.27.5\nOS/Arch: linux/amd64\nlogs\nsettings.json\ntmp\nc2c0250 Enable Entire\n0762316 add first entire checkpoint\n98cc3a9 Update README.md\n863f082 update\nb5d0ee4 update\n",
+              "exit": 0,
+              "truncated": false
+            },
+            "title": "cd /home/eccf/examples/reusable-data-table-component-vue && git status --short | head; ls -a; which entire; entire --version 2>&1 | head -3; ls .entire 2>&1 | head; git log --oneline | head -5",
+            "time": {
+              "start": 1797002209782,
+              "end": 1797002209799
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265ada313001pmEmrtno61iKTV",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ad975e002s0qSIk0jV11JTd"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-finish",
+          "tokens": {
+            "total": 15708,
+            "input": 4,
+            "output": 174,
+            "reasoning": 0,
+            "cache": {
+              "write": 15530,
+              "read": 0
+            }
+          },
+          "cost": 0.040573,
+          "id": "prt_265adaa650015YW4kMxCwh0VlH",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ad975e002s0qSIk0jV11JTd"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265ad960e001wWqg2s7o6EFDzk",
+        "role": "assistant",
+        "mode": "plan",
+        "agent": "plan",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0.0039845,
+        "tokens": {
+          "total": 16125,
+          "input": 2,
+          "output": 126,
+          "reasoning": 0,
+          "cache": {
+            "write": 467,
+            "read": 15530
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002209942,
+          "completed": 1797002212362
+        },
+        "finish": "tool-calls",
+        "id": "msg_265adaa96002Tc0EY3h5gJOHUM",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265adaf98001lADwl18Iqxl4BJ",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adaa96002Tc0EY3h5gJOHUM"
+        },
+        {
+          "type": "tool",
+          "tool": "bash",
+          "callID": "toolu_01URzY2KdWE5CekKvD9m3Wyz",
+          "state": {
+            "status": "completed",
+            "input": {
+              "command": "cd /home/eccf/examples/reusable-data-table-component-vue && cat .entire/settings.json; cat hello-entire.md; ls .opencode; entire status 2>&1 | head -20; entire --help 2>&1 | head -40"
+            },
+            "output": "{\n  \"enabled\": true,\n  \"telemetry\": true,\n  \"checkpoints\": {\n    \"primary\": {\n      \"type\": \"git-refs\"\n    }\n  }\n}\nnode_modules\npackage-lock.json\npackage.json\nplugin\n● Enabled · branch test-trail\n  Agents · OpenCode\n  Checkpoint backend · git-refs (.entire/settings.json)\n  Checkpoints sync to: origin\n  Session intent · on\n\n── Active Sessions ─────────────────────────────────────────\n\nOpenCode · ses_d9a526a1dffe1hs0Z9CdwIXwK1\nstarted just now\n\n────────────────────────────────────────────────────────────\n1 session\n\nAgents: run `entire agent-help` for machine-readable usage.\nThe command-line interface for Entire\n\nGetting Started:\n  To get started with Entire CLI, run 'entire enable' to enable\n  session tracking in your repository, then 'entire agent add <name>'\n  to install hooks for a specific agent. For more information, visit:\n  https://docs.entire.io/overview\n\n\nEnvironment Variables:\n  ACCESSIBLE    Set to any value (e.g., ACCESSIBLE=1) to enable accessibility\n                mode. This uses simpler text prompts instead of interactive\n                TUI elements, which works better with screen readers.\n\nUsage:\n  entire [flags]\n  entire [command]\n\nEntire Setup:\n  agent                      Manage agent integrations (add, remove, list)\n  clean                      Clean up Entire session data\n  configure                  Update Entire settings in the current repository\n  disable                    Disable Entire in current repository\n  doctor                     Diagnose and fix session issues\n  enable                     Enable Entire in current repository\n  plugin                     Manage Entire plugins (install, list, upgrade, search, remove)\n  status                     Show Entire status\n\nSessions & Checkpoints:\n  activity                   Show your activity overview\n  checkpoint                 Inspect and search checkpoints\n  dispatch                   Generate a dispatch summarizing recent agent work\n  recap                      Summarize recent checkpoint activity\n  search                     Search checkpoints, commits, and sessions using semantic and keyword matching\n  session                    Manage agent sessions tracked by Entire\n\nTrails:\n  trail                      Manage trails across repositories and branches\n\nAccount:\n",
+            "metadata": {
+              "output": "{\n  \"enabled\": true,\n  \"telemetry\": true,\n  \"checkpoints\": {\n    \"primary\": {\n      \"type\": \"git-refs\"\n    }\n  }\n}\nnode_modules\npackage-lock.json\npackage.json\nplugin\n● Enabled · branch test-trail\n  Agents · OpenCode\n  Checkpoint backend · git-refs (.entire/settings.json)\n  Checkpoints sync to: origin\n  Session intent · on\n\n── Active Sessions ─────────────────────────────────────────\n\nOpenCode · ses_d9a526a1dffe1hs0Z9CdwIXwK1\nstarted just now\n\n────────────────────────────────────────────────────────────\n1 session\n\nAgents: run `entire agent-help` for machine-readable usage.\nThe command-line interface for Entire\n\nGetting Started:\n  To get started with Entire CLI, run 'entire enable' to enable\n  session tracking in your repository, then 'entire agent add <name>'\n  to install hooks for a specific agent. For more information, visit:\n  https://docs.entire.io/overview\n\n\nEnvironment Variables:\n  ACCESSIBLE    Set to any value (e.g., ACCESSIBLE=1) to enable accessibility\n                mode. This uses simpler text prompts instead of interactive\n                TUI elements, which works better with screen readers.\n\nUsage:\n  entire [flags]\n  entire [command]\n\nEntire Setup:\n  agent                      Manage agent integrations (add, remove, list)\n  clean                      Clean up Entire session data\n  configure                  Update Entire settings in the current repository\n  disable                    Disable Entire in current repository\n  doctor                     Diagnose and fix session issues\n  enable                     Enable Entire in current repository\n  plugin                     Manage Entire plugins (install, list, upgrade, search, remove)\n  status                     Show Entire status\n\nSessions & Checkpoints:\n  activity                   Show your activity overview\n  checkpoint                 Inspect and search checkpoints\n  dispatch                   Generate a dispatch summarizing recent agent work\n  recap                      Summarize recent checkpoint activity\n  search                     Search checkpoints, commits, and sessions using semantic and keyword matching\n  session                    Manage agent sessions tracked by Entire\n\nTrails:\n  trail                      Manage trails across repositories and branches\n\nAccount:\n",
+              "exit": 0,
+              "truncated": false
+            },
+            "title": "cd /home/eccf/examples/reusable-data-table-component-vue && cat .entire/settings.json; cat hello-entire.md; ls .opencode; entire status 2>&1 | head -20; entire --help 2>&1 | head -40",
+            "time": {
+              "start": 1797002211860,
+              "end": 1797002212078
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265adafa20013SaILFYv1BwFG0",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adaa96002Tc0EY3h5gJOHUM"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-finish",
+          "tokens": {
+            "total": 16125,
+            "input": 2,
+            "output": 126,
+            "reasoning": 0,
+            "cache": {
+              "write": 467,
+              "read": 15530
+            }
+          },
+          "cost": 0.0039845,
+          "id": "prt_265adb3d9001VyKhWpE13oYT3w",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adaa96002Tc0EY3h5gJOHUM"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265ad960e001wWqg2s7o6EFDzk",
+        "role": "assistant",
+        "mode": "plan",
+        "agent": "plan",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0.0125262,
+        "tokens": {
+          "total": 17773,
+          "input": 2,
+          "output": 865,
+          "reasoning": 0,
+          "cache": {
+            "write": 909,
+            "read": 15997
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002212373,
+          "completed": 1797002259990
+        },
+        "finish": "tool-calls",
+        "id": "msg_265adb4150023WP8BR7Bbv9hUG",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265adc5a9001Rv6YD32nUDK3dX",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adb4150023WP8BR7Bbv9hUG"
+        },
+        {
+          "type": "reasoning",
+          "text": "",
+          "time": {
+            "start": 1797002217075,
+            "end": 1797002217087
+          },
+          "metadata": {
+            "anthropic": {
+              "signature": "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"
+            }
+          },
+          "id": "prt_265adc673001NPVj7lpM49Qq1p",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adb4150023WP8BR7Bbv9hUG"
+        },
+        {
+          "type": "tool",
+          "tool": "question",
+          "callID": "toolu_011g3YunnRw79boiEfTJaH68",
+          "state": {
+            "status": "completed",
+            "input": {
+              "questions": [
+                {
+                  "header": "Périmètre",
+                  "question": "Quelles fonctionnalités veux-tu tester ?",
+                  "multiple": true,
+                  "options": [
+                    {
+                      "label": "Lecture seule",
+                      "description": "doctor, status, list, activity, recap"
+                    },
+                    {
+                      "label": "Checkpoint + commit",
+                      "description": "Modifier un fichier et committer pour créer un checkpoint"
+                    },
+                    {
+                      "label": "Search / dispatch",
+                      "description": "Recherche sémantique et résumés"
+                    },
+                    {
+                      "label": "Trails",
+                      "description": "Gestion des trails sur la branche test-trail"
+                    },
+                    {
+                      "label": "Rewind / clean",
+                      "description": "Opérations de restauration et nettoyage"
+                    }
+                  ]
+                },
+                {
+                  "header": "Push vers origin",
+                  "question": "Autoriser un push des checkpoints vers origin ?",
+                  "options": [
+                    {
+                      "label": "Non (Recommended)",
+                      "description": "Tout reste en local"
+                    },
+                    {
+                      "label": "Oui",
+                      "description": "Pousser branche et checkpoints"
+                    }
+                  ]
+                }
+              ]
+            },
+            "output": "User has answered your questions: \"Quelles fonctionnalités veux-tu tester ?\"=\"Checkpoint + commit, Trails\", \"Autoriser un push des checkpoints vers origin ?\"=\"Oui\". You can now continue with the user's answers in mind.",
+            "metadata": {
+              "answers": [
+                [
+                  "Checkpoint + commit",
+                  "Trails"
+                ],
+                [
+                  "Oui"
+                ]
+              ],
+              "truncated": false
+            },
+            "title": "Asked 2 questions",
+            "time": {
+              "start": 1797002218844,
+              "end": 1797002259900
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265adc685001zR1ugeYlUhv1sN",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adb4150023WP8BR7Bbv9hUG"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-finish",
+          "tokens": {
+            "total": 17773,
+            "input": 2,
+            "output": 865,
+            "reasoning": 0,
+            "cache": {
+              "write": 909,
+              "read": 15997
+            }
+          },
+          "cost": 0.0125262,
+          "id": "prt_265ae6dd4001bmD0LeUU2G2BIG",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265adb4150023WP8BR7Bbv9hUG"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265ad960e001wWqg2s7o6EFDzk",
+        "role": "assistant",
+        "mode": "plan",
+        "agent": "plan",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0.0088246,
+        "tokens": {
+          "total": 18383,
+          "input": 2,
+          "output": 459,
+          "reasoning": 0,
+          "cache": {
+            "write": 1016,
+            "read": 16906
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002259996,
+          "completed": 1797002264005
+        },
+        "finish": "stop",
+        "id": "msg_265ae6e1c002Nd020tQeoGYLEH",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265ae7d01001fTZoWt6yEd1VSw",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ae6e1c002Nd020tQeoGYLEH"
+        },
+        {
+          "type": "text",
+          "text": "## Plan final\n\n**Étape 1 : état initial (lecture seule)**\n- `entire doctor`, `entire status`, `entire checkpoint list`, `entire trail --help`\n\n**Étape 2 : checkpoint + commit**\n- Modifier `hello-entire.md` (ajout d'une ligne de test).\n- `git add` et `git commit` sur `test-trail`. Le hook Entire crée un checkpoint.\n- Vérifier avec `entire checkpoint list` et `entire checkpoint inspect <id>`.\n- Tester `entire search` sur le contenu du checkpoint.\n\n**Étape 3 : trails**\n- Créer un trail sur `test-trail` avec `entire trail` (je regarde d'abord la syntaxe exacte avec `--help`).\n- Lister et inspecter le trail, puis le lier au checkpoint.\n\n**Étape 4 : push**\n- `git push origin test-trail`, ce qui synchronise aussi les refs de checkpoints.\n- Vérifier côté remote avec `git ls-remote origin | grep -i entire`.\n\n**Risques**\n- Le push modifie le remote. Je ne pousserai que `test-trail`, sans force.\n- Le commit de test sera visible dans l'historique de la branche.\n\nPour lancer l'exécution, quitte le mode plan et dis-moi « go ».",
+          "time": {
+            "start": 1797002263829,
+            "end": 1797002263872
+          },
+          "id": "prt_265ae7d15001a4bmRMNqg67jHa",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ae6e1c002Nd020tQeoGYLEH"
+        },
+        {
+          "reason": "stop",
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-finish",
+          "tokens": {
+            "total": 18383,
+            "input": 2,
+            "output": 459,
+            "reasoning": 0,
+            "cache": {
+              "write": 1016,
+              "read": 16906
+            }
+          },
+          "cost": 0.0088246,
+          "id": "prt_265ae7d87001edV1D7E0pJasRz",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265ae6e1c002Nd020tQeoGYLEH"
+        }
+      ]
+    },
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1797002397886
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "C2-anthropic",
+          "modelID": "claude-sonnet-5-5",
+          "variant": "Max Thinking"
+        },
+        "summary": {
+          "diffs": []
+        },
+        "id": "msg_265b088be001CZgLRDxr5giBwF",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "go",
+          "id": "prt_265b088ca001i5rHM3kn5Y0g33",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b088be001CZgLRDxr5giBwF"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265b088be001CZgLRDxr5giBwF",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0.0476405,
+        "tokens": {
+          "total": 18409,
+          "input": 4,
+          "output": 216,
+          "reasoning": 0,
+          "cache": {
+            "write": 18189,
+            "read": 0
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002398111,
+          "completed": 1797002400711
+        },
+        "finish": "tool-calls",
+        "id": "msg_265b0899f002Q3o1ggrxwtNyQo",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265b08ddd00141rjXTsGkkc4Va",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b0899f002Q3o1ggrxwtNyQo"
+        },
+        {
+          "type": "tool",
+          "tool": "bash",
+          "callID": "toolu_01Kpccq8v5Q31rxAuMt3bbEY",
+          "state": {
+            "status": "completed",
+            "input": {
+              "command": "cd /home/eccf/examples/reusable-data-table-component-vue && entire doctor 2>&1 | head -20; entire checkpoint list 2>&1 | head -15; entire trail --help 2>&1 | head -30"
+            },
+            "output": "✓ Metadata branches: OK (no remote-tracking metadata ref found)\n\n✓ Git hooks: OK\n✓ OpenCode hook config: OK\n✓ Legacy shadow branches: none\n✓ Legacy checkpoints: OK\nNo stuck sessions found.\n  branch       test-trail\n  checkpoints  0\n\nNo checkpoints found on this branch.\nCheckpoints appear here after you commit agent work. Run `entire checkpoint list --pending` to see what the next checkpoint will contain.\nA trail captures project intent across repositories and branches. Manage intent and discussions on the whole trail; use --repo and --branch to select context for checkout, sessions, findings, and approvals.\n\nUsage:\n  entire trail [flags]\n  entire trail [command]\n\nAvailable Commands:\n  approvals       List approval decisions on a trail\n  approve         Approve a trail\n  attachment      Upload, list, and remove images for a trail's intent\n  checkout        Check out a trail's branch\n  ci-pr           Create or link the GitHub pull request that runs CI\n  comment         Discuss the whole trail across repositories\n  create          Create a trail and publish its branch\n  finding         Manage a trail's agent findings\n  link            Link a repository branch to a trail\n  list            List trails in a project\n  merge           Merge one of a trail's changes into its base\n  ready           Mark a trail ready for review\n  rerun-review    Review a trail's current head again\n  resume          Resume a trail's agent session\n  retarget        Change the base branch a trail merges into\n  sessions        List the agent sessions behind a trail's commits\n  show            Show trail intent and its repositories and branches\n  stack           Show the stack a trail's Change belongs to\n  timeline        Show a trail's activity: commits, reviews, findings, and approvals\n  unlink          Unlink a repository branch without deleting its work\n  update          Update project intent and lifecycle\n  update-branch   Merge the base branch into a trail's branch\n  watch           Tail events for a trail's selected repository branch\n",
+            "metadata": {
+              "output": "✓ Metadata branches: OK (no remote-tracking metadata ref found)\n\n✓ Git hooks: OK\n✓ OpenCode hook config: OK\n✓ Legacy shadow branches: none\n✓ Legacy checkpoints: OK\nNo stuck sessions found.\n  branch       test-trail\n  checkpoints  0\n\nNo checkpoints found on this branch.\nCheckpoints appear here after you commit agent work. Run `entire checkpoint list --pending` to see what the next checkpoint will contain.\nA trail captures project intent across repositories and branches. Manage intent and discussions on the whole trail; use --repo and --branch to select context for checkout, sessions, findings, and approvals.\n\nUsage:\n  entire trail [flags]\n  entire trail [command]\n\nAvailable Commands:\n  approvals       List approval decisions on a trail\n  approve         Approve a trail\n  attachment      Upload, list, and remove images for a trail's intent\n  checkout        Check out a trail's branch\n  ci-pr           Create or link the GitHub pull request that runs CI\n  comment         Discuss the whole trail across repositories\n  create          Create a trail and publish its branch\n  finding         Manage a trail's agent findings\n  link            Link a repository branch to a trail\n  list            List trails in a project\n  merge           Merge one of a trail's changes into its base\n  ready           Mark a trail ready for review\n  rerun-review    Review a trail's current head again\n  resume          Resume a trail's agent session\n  retarget        Change the base branch a trail merges into\n  sessions        List the agent sessions behind a trail's commits\n  show            Show trail intent and its repositories and branches\n  stack           Show the stack a trail's Change belongs to\n  timeline        Show a trail's activity: commits, reviews, findings, and approvals\n  unlink          Unlink a repository branch without deleting its work\n  update          Update project intent and lifecycle\n  update-branch   Merge the base branch into a trail's branch\n  watch           Tail events for a trail's selected repository branch\n",
+              "exit": 0,
+              "truncated": false
+            },
+            "title": "cd /home/eccf/examples/reusable-data-table-component-vue && entire doctor 2>&1 | head -20; entire checkpoint list 2>&1 | head -15; entire trail --help 2>&1 | head -30",
+            "time": {
+              "start": 1797002400621,
+              "end": 1797002400629
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265b08de6001Z4QkDj2E15gjEN",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b0899f002Q3o1ggrxwtNyQo"
+        },
+        {
+          "type": "tool",
+          "tool": "bash",
+          "callID": "toolu_01MMvUsWuzPJxhRyGzsdmeid",
+          "state": {
+            "status": "completed",
+            "input": {
+              "command": "echo \"Entire-Session-Intent: Tester les fonctionnalites de Entire CLI (checkpoints, search, trails, push) sur ce projet\""
+            },
+            "output": "Entire-Session-Intent: Tester les fonctionnalites de Entire CLI (checkpoints, search, trails, push) sur ce projet\n",
+            "metadata": {
+              "output": "Entire-Session-Intent: Tester les fonctionnalites de Entire CLI (checkpoints, search, trails, push) sur ce projet\n",
+              "exit": 0,
+              "truncated": false
+            },
+            "title": "echo \"Entire-Session-Intent: Tester les fonctionnalites de Entire CLI (checkpoints, search, trails, push) sur ce projet\"",
+            "time": {
+              "start": 1797002400162,
+              "end": 1797002400180
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265b09046001U9KQH27RJmwuCo",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b0899f002Q3o1ggrxwtNyQo"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-finish",
+          "tokens": {
+            "total": 18409,
+            "input": 4,
+            "output": 216,
+            "reasoning": 0,
+            "cache": {
+              "write": 18189,
+              "read": 0
+            }
+          },
+          "cost": 0.0476405,
+          "id": "prt_265b093a6001y2GxYBvbq2GvYP",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b0899f002Q3o1ggrxwtNyQo"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_265b088be001CZgLRDxr5giBwF",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "variant": "Max Thinking",
+        "path": {
+          "cwd": "/home/eccf/examples/reusable-data-table-component-vue",
+          "root": "/home/eccf/examples/reusable-data-table-component-vue"
+        },
+        "cost": 0,
+        "tokens": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache": {
+            "read": 0,
+            "write": 0
+          }
+        },
+        "modelID": "claude-sonnet-5-5",
+        "providerID": "C2-anthropic",
+        "time": {
+          "created": 1797002400715
+        },
+        "id": "msg_265b093cb001MLpHVD1y457BqG",
+        "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1"
+      },
+      "parts": [
+        {
+          "snapshot": "60a7a18ec7f1f2f8df368d3bf257b40f006b76b7",
+          "type": "step-start",
+          "id": "prt_265b09847001lJVT7RD9hwyGUQ",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b093cb001MLpHVD1y457BqG"
+        },
+        {
+          "type": "text",
+          "text": "Le diagnostic est propre. Je passe à la modification et au commit.",
+          "time": {
+            "start": 1797002401873,
+            "end": 1797002401881
+          },
+          "id": "prt_265b098510017Pp9O3UXnsPy0O",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b093cb001MLpHVD1y457BqG"
+        },
+        {
+          "type": "tool",
+          "tool": "bash",
+          "callID": "toolu_01C8WAiPRQ49YNCJXbLVDgnp",
+          "state": {
+            "metadata": {
+              "output": ""
+            },
+            "status": "running",
+            "input": {
+              "command": "cd /home/eccf/examples/reusable-data-table-component-vue && echo \"\nTest checkpoint Entire: $(date -I)\" >> hello-entire.md && git add hello-entire.md && git commit -q -m \"Test Entire checkpoint\" && git log --oneline | head -2; entire checkpoint list 2>&1 | head; entire trail create --help 2>&1 | head -25"
+            },
+            "time": {
+              "start": 1797002402735
+            }
+          },
+          "metadata": {
+            "anthropic": {
+              "caller": {
+                "type": "direct"
+              }
+            }
+          },
+          "id": "prt_265b0985c001HCqD5PTjFGY4HL",
+          "sessionID": "ses_d9a526a1dffe1hs0Z9CdwIXwK1",
+          "messageID": "msg_265b093cb001MLpHVD1y457BqG"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+j'ai installé entire cli sur ce projet et j'aimerais tester les fonctionnalités de entire.
