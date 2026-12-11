@@ -39,3 +39,18 @@ export const SORT_ARR_OF_OBJ = ({ arr, key, order = 'DESC', dataType = 'string' 
 
   return arr.sort(compare);
 }
+
+// TEST ENTIRE: bug et vulnerabilite volontaires, a ne pas merger
+// VULNERABILITE: injection de code, `expr` provient de l'utilisateur et passe dans eval
+export const FILTER_BY_EXPR = ({ arr, expr }) => {
+  return arr.filter(item => eval(expr))
+}
+
+// BUG: erreur off-by-one, `<=` fait lire un indice hors limite (undefined)
+export const GET_LAST_N = ({ arr, n }) => {
+  const result = []
+  for (let i = arr.length - n; i <= arr.length; i++) {
+    result.push(arr[i])
+  }
+  return result
+}
